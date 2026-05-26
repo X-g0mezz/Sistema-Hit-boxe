@@ -1,0 +1,481 @@
+/* =====================
+   BASE
+   ===================== */
+body {
+    background-color: black;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* =====================
+   MENU / NAV
+   ===================== */
+.home {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 8px 0 12px 0;
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+#logo {
+    position: absolute;
+    left: 20px;
+    top: 5px;
+}
+
+#caixa1 {
+    background-color: #464343;
+    border-radius: 100px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+}
+
+#caixa2 {
+    background-color: black;
+    border: 1px solid white;
+    border-radius: 100px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#caixa3 {
+    background-color: black;
+    border: 1px solid white;
+    border-radius: 100px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+}
+
+#caixa4 {
+    background-color: rgb(104, 0, 0);
+    border: 1px solid white;
+    border-radius: 100px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+}
+
+/* Botões do menu */
+#faq {
+    background: none;
+    border: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    padding: 2px 6px;
+}
+
+#sobre, #planos, #cadastro {
+    background: none;
+    border: none;
+    color: white;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+    padding: 2px 10px;
+}
+
+#inicio {
+    background: none;
+    border: none;
+    border-radius: 100px;
+    color: white;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+    padding: 4px 14px;
+}
+
+/* Aba ativa no menu */
+button.ativo {
+    background-color: rgb(104, 0, 0) !important;
+    border: 1px solid white !important;
+    border-radius: 100px !important;
+    color: white !important;
+    padding: 4px 14px !important;
+}
+
+#Login {
+    background-color: rgb(104, 0, 0);
+    border: none;
+    border-radius: 100px;
+    color: white;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+    padding: 4px 14px;
+}
+
+
+/* =====================
+   INDEX - HERO
+   ===================== */
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    margin-top: 0;
+}
+
+#logo1 {
+    position: absolute;
+    right: 0;
+    top: 60px;
+    width: 65%;
+    height: calc(100vh - 60px);
+    object-fit: cover;
+    filter: grayscale(70%);
+}
+
+#logo2 {
+    position: absolute;
+    width: 40%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#texto-logo {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    white-space: nowrap;
+    margin: 0;
+}
+
+#Bprincipal {
+    position: absolute;
+    top: 72%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(104, 0, 0);
+    border: 1px solid white;
+    border-radius: 100px;
+    color: white;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 20px;
+    padding: 16px 24px;
+    cursor: pointer;
+    outline: none;
+}
+
+
+/* =====================
+   INDEX - DIFERENCIAIS
+   ===================== */
+.Tit {
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 46px;
+    text-decoration: underline;
+    font-weight: 100;
+    margin: 40px 0 20px 0;
+}
+
+.secao-diferenciais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 20px 40px 60px 40px;
+}
+
+#caixa5 {
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(207, 0, 0);
+    width: 400px;
+    padding: 20px 20px 20px 10px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.diferenciais::before {
+    content: '✓';
+    color: rgb(207, 0, 0);
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.diferenciais {
+    margin-left: 20px;
+    font-size: 20px;
+    color: black;
+}
+
+#chines {
+    width: 400px;
+    height: 380px;
+    border-radius: 20px;
+    border: 2px solid rgb(207, 0, 0);
+    object-fit: cover;
+}
+
+
+/* =====================
+   INDEX - CARDS DE PLANOS
+   ===================== */
+.secao-planos {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px 40px 80px 40px;
+    flex-wrap: wrap;
+}
+
+.caixas1, .caixas2 {
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(207, 0, 0);
+    width: 300px;
+    padding: 16px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.caixas3 {
+    background-color: rgb(0, 0, 0);
+    border: 2px solid rgb(207, 0, 0);
+    width: 300px;
+    padding: 16px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+#plano-round, #plano-professional, #plano-nocaute {
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.diferenciais1::before, .diferenciais2::before {
+    content: '✓';
+    color: rgb(207, 0, 0);
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.diferenciais1, .diferenciais2 {
+    margin-left: 10px;
+    font-size: 16px;
+    color: black;
+}
+
+.diferenciais3::before {
+    content: '✓';
+    color: rgb(207, 0, 0);
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.diferenciais3 {
+    margin-left: 10px;
+    font-size: 16px;
+    color: white;
+}
+
+.Matriculas {
+    background-color: rgb(104, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 70px;
+    color: white;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 18px;
+    padding: 12px 20px;
+    cursor: pointer;
+    outline: none;
+    margin-top: auto;
+    align-self: center;
+}
+
+.Matriculas1 {
+    background-color: rgb(104, 0, 0);
+    border: 1px solid white;
+    border-radius: 70px;
+    color: white;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 18px;
+    padding: 12px 20px;
+    cursor: pointer;
+    outline: none;
+    margin-top: auto;
+    align-self: center;
+}
+
+
+/* =====================
+   PLANOS - HERO
+   ===================== */
+#rolagem {
+    margin-top: 80px;
+}
+
+#plano {
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.separar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 40px;
+    padding: 0 40px;
+    flex-wrap: wrap;
+}
+
+.neon {
+    color: black;
+    text-shadow: 2px 2px 5px white;
+    -webkit-text-stroke: 0.5px white;
+    font-size: 36px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+}
+
+
+/* =====================
+   PLANOS - SEÇÕES
+   ===================== */
+#lateral2, #lateral3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 80px;
+    padding: 0 40px;
+    flex-wrap: wrap;
+}
+
+.escritas2, .escritas3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#round, #professional {
+    color: white;
+    font-size: 46px;
+    font-family: glacial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.separa2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.fundovermelho {
+    background-color: #c40000;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.fundocinza {
+    text-decoration: line-through;
+    background-color: #5a5858;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 22px;
+    font-weight: bold;
+    opacity: 0.7;
+}
+
+.gratis {
+    text-shadow: 2px 2px 5px white;
+    font-size: 16px;
+    margin: 0;
+    color: white;
+}
+
+#fundocareca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sobreplano {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid red;
+    border-radius: 20px;
+    padding: 25px;
+    width: 420px;
+    box-sizing: border-box;
+}
+
+.sobreplano p {
+    color: black;
+    font-size: 15px;
+    margin-bottom: 14px;
+    padding-left: 24px;
+    position: relative;
+    text-align: left;
+}
+
+.sobreplano p::before {
+    content: "✔";
+    color: red;
+    position: absolute;
+    left: 0;
+}
+
+.sobreplano button {
+    display: block;
+    margin: 16px auto 0 auto;
+    padding: 10px 22px;
+    background-color: #c40000;
+    color: white;
+    border-radius: 50px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+#careca, #loiro, #imagem3 {
+    max-width: 100%;
+    height: auto;
+}
